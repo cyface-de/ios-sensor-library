@@ -22,7 +22,7 @@ jobs:
   build:
     # Only for pushes (assumes protected main branch) and for PRs from this repo (not from forks)
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: macos-15
+    runs-on: macos-26
 
     steps:
     - uses: actions/checkout@v7
