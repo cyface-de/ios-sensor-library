@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         // Dependencies declare other packages that this package depends on.
         // DataCompression Library to handle complicated ObjectiveC compression API.
-        .package(url: "https://github.com/mw99/DataCompression.git", from: "3.8.0"),
+        .package(url: "https://github.com/mw99/DataCompression.git", from: "3.10.0"),
         // Apple library to handle Protobuf conversion for transmitting files in the Protobuf format.
         .package(url: "https://github.com/apple/swift-protobuf.git", from: "1.28.2"),
         // Library for handling OAuth Login Process
