@@ -18,7 +18,7 @@ let package = Package(
         // DataCompression Library to handle complicated ObjectiveC compression API.
         .package(url: "https://github.com/mw99/DataCompression.git", from: "3.8.0"),
         // Apple library to handle Protobuf conversion for transmitting files in the Protobuf format.
-        .package(url: "https://github.com/apple/swift-protobuf.git", from: "1.28.2"),
+        .package(url: "https://github.com/apple/swift-protobuf.git", from: "1.43.0"),
         // Library for handling OAuth Login Process
         .package(url: "https://github.com/openid/AppAuth-iOS.git", .upToNextMajor(from: "1.7.6")),
 
